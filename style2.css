@@ -358,3 +358,11 @@ footer p{
 .light-mode .skill-card h3 {
     color: #17233b;
 }
+.light-mode .about-card,
+.light-mode .skill-card,
+.light-mode .project-card,
+.light-mode .education-card,
+.light-mode .contact-card {
+    background-color: #ffffff;
+    color: #333333;
+}
